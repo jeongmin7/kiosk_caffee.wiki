@@ -13,5 +13,5 @@
   <ul>
     <li><a href="https://github.com/codestates/torys-journey/wiki/Team-Members">👯 Team Members</a></li>
     <li><a href="https://github.com/codestates/torys-journey/wiki/Team-Rule">📔 Team rule</a></li>
-    <li><a href="https://github.com/codestates/torys-journey/wiki/Framework-&-Library-version">💻 Framework & Library Version </a></li>
+    <li><a href="https://github.com/jeongmin7/kiosk_caffee/wiki/%F0%9F%92%BB-Framework-&-Library-Version">💻 Framework & Library Version </a></li>
  </ul>
