@@ -4,7 +4,7 @@
   </ul>
 <h1>🗓Plan</h1>
   <ul>
-     <li><a href="">🛠 Skill Stack</a></li>
+    
      <li><a href="https://github.com/jeongmin7/kiosk_caffee/wiki/Wireframe">📐 Wireframe</a></li>
  <li><a href="">🛠 Skill Stack</a></li>
      <li><a href="">📈 Flowchart</a></li>
