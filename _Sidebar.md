@@ -6,7 +6,7 @@
   <ul>
 <li><a href="https://github.com/jeongmin7/kiosk_caffee/wiki/Wireframe">📐 Wireframe</a></li>
 <li><a href="https://github.com/jeongmin7/kiosk_caffee/wiki/%08Skill-stack">🛠 Skill Stack</a></li>
-     <li><a href="https://github.com/jeongmin7/kiosk_caffee/wiki/flowchart">📈 Flowchart</a></li>
+    
 
   </ul>
 <h1>🙋‍♂️Team</h1>
