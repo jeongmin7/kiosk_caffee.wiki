@@ -9,7 +9,7 @@ Stack :
 <img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white"/>
 
-<img src="https://user-images.githubusercontent.com/91522505/158719349-e1063295-3ea5-49e9-955c-79acd7492cb1.png" width="200" height="200"/>   
+
  
 
 Name : 이정민
@@ -23,5 +23,5 @@ Stack :
 <img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white"/>
 
-<img src="https://user-images.githubusercontent.com/91522505/158719349-e1063295-3ea5-49e9-955c-79acd7492cb1.png" width="200" height="200"/>   
+ 
  
